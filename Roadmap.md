@@ -1,0 +1,8 @@
+__0.1.0__  
+Angular proof complete.
+
+__0.0.0__  
+Base styles and example markup to optionally be used to bootstrap proofs.
+
+## Timeline
+We are hoping to reach 0.1.0 by the end of 2013.
