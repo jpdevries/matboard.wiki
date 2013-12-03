@@ -2,6 +2,7 @@ __0.1.0__
 Angular proof complete.
 
 __0.0.0__  
+_Released Dec 3, 2013_  
 Base styles and example markup to optionally be used to bootstrap proofs.
 
 ## Timeline
