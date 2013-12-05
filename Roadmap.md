@@ -1,4 +1,8 @@
+__0.2.0__    
+Backbone proof complete.
+
 __0.1.0__  
+_Released Dec 5, 2013_  
 Angular proof complete.
 
 __0.0.0__  
