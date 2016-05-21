@@ -20,6 +20,7 @@ http://jpdevries.github.io/matboard/labs/resource-edit/
 ### To dos
  - [ ] Internationalization
  - [ ] Tests
+ - [ ] a11y audit
 
 ### Up for Consideration
  - [ ] Node backend? (for proofs)
