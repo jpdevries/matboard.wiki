@@ -3,8 +3,11 @@ The Resource Edit lab experiments with an HTML and mobile first take on the MODX
 The React + Redux proof can be accessed at:  
 http://jpdevries.github.io/matboard/labs/resource-edit/
 
+Notice as you interact with the form the console logs the current state of the store.
+
 ### Screenshot
 ![](http://j4p.us/1z2K2q2x171F/Screen%20Shot%202016-05-21%20at%202.33.34%20PM.png)
+![](http://j4p.us/3k1n011f090s/Screen%20Shot%202016-05-21%20at%202.47.00%20PM.png)
 
 ### Screencasts
  - [Matboard + Redux MODX Resource Edit Concept ](https://vimeo.com/167354210)
