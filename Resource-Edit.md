@@ -20,6 +20,12 @@ Notice as you interact with the form the console logs the current state of the s
  - React + Redux 0.15
  - Two Way Data Binding
 
+### Front End Dependencies
+ - React
+ - ReactDOM
+ - Redux
+ - React Redux
+
 ### To dos
  - [ ] Internationalization
  - [ ] Tests
