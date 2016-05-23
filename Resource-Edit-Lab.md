@@ -32,8 +32,8 @@ Notice as you interact with the form the console logs the current state of the s
  - [ ] a11y audit
 
 ### Up for Consideration
- - [ ] Node backend? (for proofs)
  - [ ] AngularJS Driver?
+ - [ ] VanillaJS Driver?
 
 ### Notes
 This was my first time using Redux and I love it. It took some time to understand the fundamental concepts of using a store with reducers and actions but once it clicks, a new super power is unlocked. React + Redux allows us to hook our views up to the database with two&ndash;way data binding while maintaining complete creative freedom over our views. 
