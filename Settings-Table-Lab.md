@@ -34,11 +34,12 @@ $('.settings-table').each(function(){
  - Focus Show
 
 ### Todos
+ - Progressively Enhance
 - [ ] remove jQuery dependency (port to VanillaJS)
 - [ ] a11y audit
 
 ### Notes
-While jQuery is used to toggle a `.open` class, this affect can also be achieved with pure CSS3. jQuery is used for cross browser compatibility. `.no-js` users will be presented with all `.contextual-setting` forms initially expanded. 
+While jQuery is used to toggle a `.open` class, this affect can also be achieved solely with pure CSS3. jQuery is used for cross browser compatibility. `.no-js` users will be presented with all `.contextual-setting` forms initially expanded. 
 
 ```scss
 tbody {
