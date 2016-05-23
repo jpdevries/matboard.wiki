@@ -2,7 +2,7 @@ The goal of this experiment is to create a settings table that displays a large 
 
 The Settings Table lab experiments with an HTML and mobile first take on the MODX System Settings page. The components and findings could be applied to other pages such as Context Settings or even managing User Groups. 
 
-The React + Redux proof can be accessed at:  
+This proof can be accessed at:  
 http://jpdevries.github.io/matboard/labs/settings-table/
 
 Notice as setting rows receive focus a corresponding form appears.
