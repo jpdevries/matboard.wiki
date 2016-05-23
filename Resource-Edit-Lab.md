@@ -31,6 +31,9 @@ Notice as you interact with the form the console logs the current state of the s
  - [ ] Tests
  - [ ] a11y audit
 
+### Design Patterns
+- Mirrored Calls to Action
+
 ### Up for Consideration
  - [ ] AngularJS Driver?
  - [ ] VanillaJS Driver?
