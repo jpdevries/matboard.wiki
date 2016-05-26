@@ -32,6 +32,7 @@ $('.settings-table').each(function(){
 ### Design Patterns
  - Async Collapse
  - Focus Show
+ - Flexible Items
 
 ### Todos
 - [ ] Progressively Enhance
