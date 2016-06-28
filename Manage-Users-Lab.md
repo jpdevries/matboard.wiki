@@ -1,4 +1,4 @@
-The Manage Users demo can be accessed at:
+The Manage Users demo can be accessed at:  
 http://jpdevries.github.io/matboard/labs/manage-users/
 
 The Manage Users Lab experiments with an HTML and mobile first concept for page to create, quick create, edit, duplicate, delete, and email users. There is a Quick Create form which is initially hidden behind a button for `.js` users followed by search and filter components. Below the search area is a User Group component for each group of users. One user can belong to one or more user groups. Updating a single user object in the Redux store will reflect the change in the one or more user groups that user belongs to.
