@@ -9,6 +9,11 @@ The User Group component follows the pattern explored in the [Settings Table Lab
 ![](http://j4p.us/020t1F1y3F1N/Screen%20Shot%202016-05-31%20at%2011.29.56%20AM.png)  
 ![](http://j4p.us/0M3F1c1r0F0K/Screen%20Shot%202016-05-31%20at%2011.30.43%20AM.png)
 
+## Bulk Actions
+Bulk Actions such as activate, suspend, delete, and email can be performed on multiple members of a group. JavaScript users can asynchronously choose users to perform bulk actions on. `.no-js` users will only be able to perform the on the entire&nbsp;group.  
+
+![](http://j4p.us/0N2D0N0b132C/email_mgab.gif)  
+
 ### Screencasts
  - [Manage Users Concept](https://vimeo.com/168413717)
 
